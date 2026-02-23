@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>OBR PROMO - Ofertas Exclusivas</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif;}
+
+body{
+background:linear-gradient(-45deg,#0f0f0f,#1a1a1a,#111,#222);
+background-size:400% 400%;
+animation:gradient 10s ease infinite;
+color:white;
+text-align:center;
+overflow-x:hidden;
+}
+
+@keyframes gradient{
+0%{background-position:0% 50%;}
+50%{background-position:100% 50%;}
+100%{background-position:0% 50%;}
+}
+
+header{
+background:#ff0000;
+padding:15px;
+font-weight:bold;
+font-size:20px;
+letter-spacing:1px;
+box-shadow:0 0 20px rgba(255,0,0,0.8);
+}
+
+.hero{
+padding:30px 20px;
+animation:fadeIn 2s ease;
+}
+
+.hero img{
+width:100%;
+max-width:420px;
+border-radius:20px;
+box-shadow:0 0 40px rgba(255,0,0,0.8);
+margin-top:20px;
+animation:zoom 2s ease;
+}
+
+h1{
+font-size:28px;
+margin:15px 0;
+}
+
+.contador{
+margin-top:10px;
+font-size:18px;
+color:#00ff88;
+font-weight:bold;
+}
+
+.timer{
+margin-top:10px;
+font-size:20px;
+color:#ffcc00;
+font-weight:bold;
+}
+
+.botao{
+display:inline-block;
+margin:20px;
+padding:18px 40px;
+background:linear-gradient(45deg,#00ff88,#00c853);
+color:white;
+text-decoration:none;
+font-weight:bold;
+border-radius:50px;
+font-size:18px;
+animation:pulse 1.5s infinite;
+box-shadow:0 0 25px rgba(0,255,120,0.9);
+transition:0.3s;
+}
+
+.botao:hover{
+transform:scale(1.15);
+}
+
+@keyframes pulse{
+0%{box-shadow:0 0 15px rgba(0,255,120,0.5);}
+50%{box-shadow:0 0 35px rgba(0,255,120,1);}
+100%{box-shadow:0 0 15px rgba(0,255,120,0.5);}
+}
+
+.prova{
+margin-top:40px;
+padding:30px 20px;
+background:rgba(0,0,0,0.6);
+backdrop-filter:blur(10px);
+}
+
+.cards{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:15px;
+margin-top:20px;
+}
+
+.card{
+background:#1e1e1e;
+padding:20px;
+border-radius:15px;
+width:250px;
+box-shadow:0 0 20px rgba(255,0,0,0.4);
+transition:0.3s;
+}
+
+.card:hover{
+transform:scale(1.05);
+}
+
+footer{
+margin-top:40px;
+padding:20px;
+background:#000;
+opacity:0.7;
+font-size:14px;
+}
+
+.notificacao{
+position:fixed;
+bottom:20px;
+left:20px;
+background:#00c853;
+padding:15px 20px;
+border-radius:10px;
+box-shadow:0 0 20px rgba(0,255,100,0.8);
+display:none;
+}
+
+@keyframes fadeIn{
+from{opacity:0;}
+to{opacity:1;}
+}
+
+@keyframes zoom{
+from{transform:scale(0.8);opacity:0;}
+to{transform:scale(1);opacity:1;}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+🔥 OBR PROMO - DESCONTOS EXTREMOS 🔥
+</header>
+
+<section class="hero">
+
+<h1>Até 75% OFF Todos os Dias</h1>
+<p>Entre agora no grupo exclusivo e receba as melhores promoções antes de todo mundo.</p>
+
+<div class="contador" id="contador">
+1.842 pessoas já entraram hoje 🔥
+</div>
+
+<div class="timer" id="timer">
+Oferta termina em: 10:00
+</div>
+
+<img src="ChatGPT Image 18 de fev. de 2026, 15_02_43.png" alt="OBR PROMO">
+
+<br>
+
+<a href="https://chat.whatsapp.com/BkAMIyKTRFPD82vVgvO9XJ" class="botao">
+ENTRAR NO GRUPO AGORA
+</a>
+
+<a href="https://www.instagram.com/obrpromo/" class="botao">SEGUIR NO INSTAGRAM</a>
+
+</section>
+
+<section class="prova">
+<h2>Por que entrar?</h2>
+
+<div class="cards">
+<div class="card">
+<h3>💰 Descontos Reais</h3>
+<p>Promoções atualizadas todos os dias.</p>
+</div>
+
+<div class="card">
+<h3>⚡ Envio Rápido</h3>
+<p>Você recebe primeiro que todo mundo.</p>
+</div>
+
+<div class="card">
+<h3>🔒 100% Seguro</h3>
+<p>Apenas lojas confiáveis.</p>
+</div>
+</div>
+</section>
+
+<div class="notificacao" id="notificacao">
+Alguém acabou de entrar no grupo!
+</div>
+
+<footer>
+© 2026 OBR PROMO - Todos os direitos reservados
+</footer>
+
+<!-- Música automática (troque o link se quiser) -->
+<audio autoplay loop>
+<source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+// CONTADOR
+let numero = 1842;
+setInterval(()=>{
+numero++;
+document.getElementById("contador").innerText =
+numero + " pessoas já entraram hoje 🔥";
+},3000);
+
+// TIMER
+let tempo = 600;
+setInterval(()=>{
+let minutos = Math.floor(tempo/60);
+let segundos = tempo%60;
+segundos = segundos < 10 ? "0"+segundos : segundos;
+document.getElementById("timer").innerText =
+"Oferta termina em: " + minutos + ":" + segundos;
+if(tempo>0){tempo--;}
+},1000);
+
+// NOTIFICAÇÕES
+let nomes=["Carlos","Mariana","Lucas","Fernanda","Rafael","Juliana","Pedro","Ana"];
+setInterval(()=>{
+let nome=nomes[Math.floor(Math.random()*nomes.length)];
+let notif=document.getElementById("notificacao");
+notif.innerText=nome+" acabou de entrar no grupo!";
+notif.style.display="block";
+setTimeout(()=>{notif.style.display="none";},3000);
+},7000);
+</script>
+
+</body>
+</html>
